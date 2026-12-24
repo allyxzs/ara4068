@@ -1,0 +1,32 @@
+# Crystal
+/lib/
+/bin/
+/.shards/
+*.dwarf
+# Node
+node_modules/
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Logs and local files
+*.log
+.env
+.env.*
+!.env.example
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
